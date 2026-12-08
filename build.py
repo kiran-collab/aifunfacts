@@ -28,7 +28,7 @@ em {{ color:var(--muted) }}
 a {{ color:var(--accent); text-decoration:none; border-bottom:1px solid transparent }}
 a:hover {{ border-bottom-color:currentColor }}
 .tbl {{ overflow-x:auto; -webkit-overflow-scrolling:touch; margin:12px -16px; padding:0 16px }}
-table {{ border-collapse:collapse; width:100%; min-width:720px; font-size:.92rem }}
+table {{ border-collapse:collapse; width:100%; min-width:560px; font-size:.92rem }}
 th, td {{ text-align:left; vertical-align:top; padding:8px 10px; border-bottom:1px solid var(--line) }}
 th {{ background:var(--head); position:sticky; top:0; font-weight:600 }}
 td:first-child {{ font-weight:600; white-space:nowrap }}
