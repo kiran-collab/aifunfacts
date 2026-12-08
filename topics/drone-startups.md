@@ -1,6 +1,6 @@
-# India's Drone Startups: A Field Guide
+# Drone startups
 
-*A quick map of who builds drones in India, by sector. Updated 7 December 2026. Tap a name for the source.*
+*Defence, farming, delivery and counter-drone. Updated 7 December 2026.*
 
 ## Defence and security
 

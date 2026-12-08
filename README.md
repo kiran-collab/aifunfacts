@@ -1,8 +1,9 @@
-# India's Drone Startups: A Field Guide
+# aifunfacts
 
-A sector-by-sector list of Indian drone startups, compiled for the Instagram page [@aifunfacts2026](https://www.instagram.com/aifunfacts2026/).
+Companion site for the Instagram page [@aifunfacts2026](https://www.instagram.com/aifunfacts2026/): one page, **India Startups**, with a collapsible section per domain.
 
-- Source text: `india-drone-startups.md`
-- Published page: built by `build.py` into `index.html` (GitHub Pages)
+- `topics/<domain>.md`: one Markdown file per domain (first line `# Title`, optional italic one-liner, then the content). Current: `drone-startups.md`.
+- `build.py`: renders every topic into `index.html`. Edit the Markdown, run `python3 build.py`, commit, push.
+- Deep link to a domain with a hash: `/#drone-startups`.
 
-To update: edit the Markdown, run `python3 build.py`, commit and push.
+Published with GitHub Pages from `main`.
